@@ -1,0 +1,168 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+/* Animated Rainbow Holi Background */
+body::before {
+  content: "";
+  position: fixed;
+  width: 300%;
+  height: 300%;
+  background: linear-gradient(
+    45deg,
+    #ff0000,
+    #ff9900,
+    #ffff00,
+    #00ff00,
+    #00ffff,
+    #0000ff,
+    #ff00ff
+  );
+  background-size: 400% 400%;
+  animation: rainbowMove 15s ease infinite;
+  z-index: -2;
+}
+
+@keyframes rainbowMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Floating Color Bubbles */
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.6;
+  animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+  from { transform: translateY(100vh) scale(0.5); }
+  to { transform: translateY(-10vh) scale(1); }
+}
+
+/* Pages */
+.page {
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.15);
+  transition: all 1s ease;
+  transform: scale(0.9);
+  opacity: 0;
+}
+
+.page.active {
+  display: flex;
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* Text Animation */
+h1 {
+  font-size: 45px;
+  animation: popIn 1.5s ease;
+}
+
+h2, p {
+  animation: fadeUp 2s ease;
+}
+
+@keyframes popIn {
+  0% { transform: scale(0); }
+  100% { transform: scale(1); }
+}
+
+@keyframes fadeUp {
+  0% { transform: translateY(40px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Button Style */
+button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg,#ff512f,#dd2476,#24c6dc);
+  background-size: 300%;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.4s;
+  animation: buttonGlow 3s infinite alternate;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+@keyframes buttonGlow {
+  0% { box-shadow: 0 0 10px #fff; }
+  100% { box-shadow: 0 0 25px #ff00cc; }
+}
+
+/* Final Glow */
+.final {
+  font-size: 60px;
+  animation: finalGlow 2s infinite alternate;
+}
+
+@keyframes finalGlow {
+  from { text-shadow: 0 0 15px white; }
+  to { text-shadow: 0 0 40px yellow; }
+}
+
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* ===== FINAL PAGE CLEAN CINEMATIC DESIGN ===== */
+
+.final-page {
+  background: radial-gradient(circle at center, #1a0026, #000000);
+  backdrop-filter: none;
+  overflow: hidden;
+}
+
+.final-content {
+  z-index: 2;
+  text-align: center;
+  animation: zoomIn 4s ease forwards;
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.final-main {
+  font-size: 65px;
+  color: white;
+  text-shadow: 0 0 20px #ff00cc,
+               0 0 40px #ff9900,
+               0 0 60px #ffff00;
+}
+
+.final-sub {
+  font-size: 28px;
+  margin-top: 15px;
+  color: #ffccff;
+}
+
+.final-line {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #cccccc;
+}

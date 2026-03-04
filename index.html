@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Holi 2026 Special - By Ayush</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="Balam Pichkari-1-Downringtone.com.mp3" type="audio/mp3">
+</audio>
+
+<div class="page active" id="page1">
+  <h1 class="title">🌈 Happy Holi 2026 🌈</h1>
+  <h2 class="subtitle">A Special Celebration by Ayush 💖</h2>
+  <button onclick="startCelebration()">Enter Celebration 🎉</button>
+</div>
+
+<div class="page" id="page2">
+  <h1>✨ Holi Quotes ✨</h1>
+  <p class="quote">"Let the colors of Holi spread love and happiness in your life."</p>
+  <p class="quote">"Splash into the colors of joy and laughter!"</p>
+  <p class="quote">"Holi is the time to break the ice and renew relationships."</p>
+  <button onclick="nextPage(3)">Next ➡</button>
+</div>
+
+<div class="page" id="page3">
+  <h1>💌 A Special Holi Letter 💌</h1>
+  <p class="letter">
+    Dear Special Person,<br><br>
+    This Holi 2026, may your life be painted with vibrant colors of success,
+    happiness, health, and love. May every shade bring you closer to your dreams.
+    Stay blessed and keep shining! 🌸<br><br>
+    With colorful wishes,<br>
+    Ayush 🎨
+  </p>
+  <button onclick="nextPage(4)">Next ➡</button>
+</div>
+
+<div class="page" id="page4">
+  <h1>🎨 Festival of Colors 🎨</h1>
+  <p>May your life be as colorful as the rainbow and as bright as sunshine!</p>
+  <div class="color-splash"></div>
+  <button onclick="nextPage(5)">Next ➡</button>
+</div>
+
+<div class="page" id="page5">
+  <h1>🌸 Joy, Peace & Prosperity 🌸</h1>
+  <p>Celebrate the beauty of togetherness and positivity.</p>
+  <button onclick="nextPage(6)">Final Wish 🎊</button>
+</div>
+
+<div class="page final-page" id="page6">
+  <div class="final-content">
+    <h1 class="final-main">🌈 Happy Holi 2026 🌈</h1>
+    <h2 class="final-sub">With Love from Ayush 💖</h2>
+    <p class="final-line">May your life shine brighter than fireworks in the sky ✨</p>
+  </div>
+
+  <canvas id="fireworks"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
